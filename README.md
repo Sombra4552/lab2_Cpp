@@ -99,6 +99,7 @@
 ### Тестирование
 ## Тест 1:Смешанные символы
 <img width="372" height="160" alt="изображение" src="https://github.com/user-attachments/assets/162212b8-8764-4aff-8941-27de001e008b" />
+
 ## Тест 2: Только цифры
 <img width="368" height="163" alt="изображение" src="https://github.com/user-attachments/assets/684a13b7-612c-40a5-aaef-aeb69fc4232a" />
 
