@@ -34,7 +34,7 @@ void task5(std::list<int>& l) {
         [](int x) { return x > 0; });
     if (itNeg == l.end() || rPos == l.rend()) return;
     l.insert(std::next(itNeg), 0);
-    l.insert(rPos.base(), 0);
+    l.insert(std::next(rPos).base(), 0);
 }
 
 void task6(std::list<int>& l1, std::list<int>& l2) {
