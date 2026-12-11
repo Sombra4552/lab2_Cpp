@@ -44,10 +44,10 @@
 4. Одним вызовом "l.insert(pos, first, last)" вставляется диапазон из 5 элементов дека в обратном порядке перед найденной позицией.
 
 ### Тестирование
+<img width="185" height="104" alt="изображение" src="https://github.com/user-attachments/assets/c0a3bb01-fbf8-4065-a185-8c532fa32715" /> <img width="238" height="115" alt="изображение" src="https://github.com/user-attachments/assets/dbfe7e49-43ba-4038-9618-d6c520e1f50b" />
 
-*(Вставить скриншот результата)*
+<img width="335" height="111" alt="изображение" src="https://github.com/user-attachments/assets/27be2fe4-190b-434d-9be9-e0147952c999" />
 
----
 
 # Задание 3
 
@@ -70,10 +70,10 @@
 В результате L2 содержит комбинированную последовательность, а L1 опустошается.
 
 ### Тестирование
+<img width="127" height="95" alt="изображение" src="https://github.com/user-attachments/assets/1603a46f-bca2-4576-8dec-7c4a685e7ad0" /> <img width="153" height="100" alt="изображение" src="https://github.com/user-attachments/assets/1cd19903-7851-4926-960d-4bc49975c57b" />
 
-*(Вставить скриншот результата)*
+<img width="283" height="119" alt="изображение" src="https://github.com/user-attachments/assets/f822b472-bad4-4d82-a907-c10097598e05" />
 
----
 
 # Задание 4
 
