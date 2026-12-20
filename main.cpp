@@ -1,6 +1,7 @@
 #include <iostream>
 #include <fstream>
 #include <windows.h>
+
 #include "task.h"
 
 int main() {
@@ -94,10 +95,7 @@ int main() {
         }
 
         case 4: {
-            std::vector<char> v;
-            inputContainer(v, 1, false);
-            if (v.empty()) break;
-            task4(v);
+            task4();
             break;
         }
 
@@ -115,19 +113,11 @@ int main() {
         case 6: {
             std::list<int> l1;
             std::cout << "Введите список L1:\n";
-            inputContainer(l1, 2, false);
-            if (l1.empty() || l1.size() % 2 != 0) {
-                std::cout << "Размер L1 должен быть чётным и >= 2!\n";
-                break;
-            }
+            inputContainer(l1, 2, false, true);   // true = требуем ЧЁТное количество
 
             std::list<int> l2;
             std::cout << "Введите список L2:\n";
-            inputContainer(l2, 2, false);
-            if (l2.empty() || l2.size() % 2 != 0) {
-                std::cout << "Размер L2 должен быть чётным и >= 2!\n";
-                break;
-            }
+            inputContainer(l2, 2, false, true);   // true = требуем ЧЁТное количество
 
             task6(l1, l2);
             std::cout << "L1: ";
@@ -137,7 +127,6 @@ int main() {
             std::cout << "\n";
             break;
         }
-
         case 7: {
             std::vector<int> v;
             inputContainer(v, 3, false);

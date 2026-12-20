@@ -18,9 +18,13 @@ void task3(std::list<int>& l1, std::list<int>& l2) {
     }
 }
 
-void task4(const std::vector<char>& v) {
-    if (v.empty()) return;
-    std::replace_copy_if(v.begin(), v.end(),
+// ИСПРАВЛЕНО: задание 4 без использования контейнеров
+void task4() {
+    std::cout << "Введите символы (Ctrl+Z для завершения): ";
+    std::istream_iterator<char> begin(std::cin);
+    std::istream_iterator<char> end;
+
+    std::replace_copy_if(begin, end,
         std::ostream_iterator<char>(std::cout, ""),
         [](char c) { return std::isdigit(static_cast<unsigned char>(c)) != 0; },
         '_');
@@ -37,7 +41,9 @@ void task5(std::list<int>& l) {
     l.insert(std::next(rPos).base(), 0);
 }
 
+// Задание 6: проверка четности размера уже реализована
 void task6(std::list<int>& l1, std::list<int>& l2) {
+    // Проверка: оба списка должны иметь четное количество элементов >= 2
     if (l1.size() < 2 || l1.size() % 2 != 0) return;
     if (l2.size() < 2 || l2.size() % 2 != 0) return;
 
@@ -62,8 +68,8 @@ void task8(const std::list<std::string>& l, std::deque<std::string>& d) {
     if (l.size() < 2) return;
     std::adjacent_difference(l.begin(), l.end(),
         std::back_inserter(d),
-        [](const std::string& right, const std::string& left) {
-            return std::string(1, left.front()) + std::string(1, right.back());
+        [](const std::string& cur, const std::string& prev) {
+            return std::string(1, prev.front()) + std::string(1, cur.back());
         });
     if (!d.empty()) d.erase(d.begin());
 }
