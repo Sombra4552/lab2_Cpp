@@ -18,7 +18,6 @@ void task3(std::list<int>& l1, std::list<int>& l2) {
     }
 }
 
-// ИСПРАВЛЕНО: задание 4 без использования контейнеров
 void task4() {
     std::cout << "Введите символы (Ctrl+Z для завершения): ";
     std::istream_iterator<char> begin(std::cin);
@@ -41,9 +40,7 @@ void task5(std::list<int>& l) {
     l.insert(std::next(rPos).base(), 0);
 }
 
-// Задание 6: проверка четности размера уже реализована
 void task6(std::list<int>& l1, std::list<int>& l2) {
-    // Проверка: оба списка должны иметь четное количество элементов >= 2
     if (l1.size() < 2 || l1.size() % 2 != 0) return;
     if (l2.size() < 2 || l2.size() % 2 != 0) return;
 
